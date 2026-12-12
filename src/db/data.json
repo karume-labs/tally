@@ -799,7 +799,7 @@
     },
     {
       "name": "6-Day Home Barbell & Dumbbell",
-      "description": "30-minute superset plan from the 6-Day Home Workout Plan v2: heavy push, legs and pull days plus volume days, with Wednesday off. The first superset gets four rounds on A days, three everywhere else; barbell work first, then one switch to dumbbells.",
+      "description": "30-minute home plan from the 6-Day Home Workout Plan v2 (Dec 12 update): five exercises per session at 3 × 10, heavy push/legs/pull A days and lighter B days, with Wednesday off. A days open with a barbell lift, then make one switch to dumbbells; supersets never mix a barbell with dumbbells.",
       "schedule": {
         "mon": "Push A",
         "tue": "Legs & Core A",
@@ -816,48 +816,40 @@
           "exercises": [
             {
               "name": "Barbell Floor Press",
-              "sets": 4,
-              "reps": "6-8",
+              "sets": 3,
+              "reps": "10",
               "rest": 90,
-              "notes": "Superset 1A · 35-40 kg BB · pair with feet-elevated push-ups",
-              "group": "Superset 1"
-            },
-            {
-              "name": "Feet-Elevated Push-Up",
-              "sets": 4,
-              "reps": "max",
-              "rest": 90,
-              "notes": "Superset 1B · bodyweight, feet on a chair · stop 1 rep short of failure",
-              "group": "Superset 1"
+              "notes": "35-40 kg BB · 3-second lowering, 1-second pause on the floor",
+              "group": ""
             },
             {
               "name": "Dumbbell Floor Press",
               "sets": 3,
-              "reps": "10-12",
-              "rest": 90,
-              "notes": "Superset 2A · 18.5 kg per hand",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 2A · 18.5 kg per hand · 1-second pause",
               "group": "Superset 2"
             },
             {
               "name": "Overhead Tricep Extension",
               "sets": 3,
-              "reps": "10-12",
-              "rest": 90,
-              "notes": "Superset 2B · 12-15 kg DB · rest 60-90s after both",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 2B · 12-15 kg DB · rest 60s after both",
               "group": "Superset 2"
             },
             {
               "name": "Close-Grip Push-Up",
               "sets": 3,
-              "reps": "max",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3A · bodyweight",
+              "notes": "Superset 3A · bodyweight · 3-second lowering",
               "group": "Superset 3"
             },
             {
               "name": "Hand Grip Strengthener",
               "sets": 3,
-              "reps": "8-12",
+              "reps": "10",
               "rest": 60,
               "notes": "Superset 3B · max grip · rest 60s after both",
               "group": "Superset 3"
@@ -870,50 +862,42 @@
           "exercises": [
             {
               "name": "Barbell Romanian Deadlift",
-              "sets": 4,
+              "sets": 3,
               "reps": "10",
               "rest": 90,
-              "notes": "Superset 1A · 40 kg BB · pair with the plank",
+              "notes": "Superset 1A · 40 kg BB · 3-second lowering",
               "group": "Superset 1"
             },
             {
               "name": "Plank",
-              "sets": 4,
+              "sets": 3,
               "reps": "40-60s",
               "rest": 90,
               "notes": "Superset 1B · bodyweight · rest 90s after both",
               "group": "Superset 1"
             },
             {
-              "name": "Barbell Glute Bridge",
+              "name": "Crunch",
               "sets": 3,
-              "reps": "12-15",
-              "rest": 90,
-              "notes": "Superset 2A · 40-50 kg BB, on the floor",
-              "group": "Superset 2"
-            },
-            {
-              "name": "Reverse Crunch",
-              "sets": 3,
-              "reps": "15",
-              "rest": 90,
-              "notes": "Superset 2B · bodyweight · rest 60-90s after both",
-              "group": "Superset 2"
+              "reps": "10",
+              "rest": 60,
+              "notes": "Bodyweight",
+              "group": ""
             },
             {
               "name": "Goblet Squat",
               "sets": 3,
-              "reps": "12",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3A · 20-30 kg DB, 3-second lowering",
+              "notes": "Superset 3A · 20-30 kg DB · 3-second lowering",
               "group": "Superset 3"
             },
             {
               "name": "Standing Dumbbell Calf Raise",
               "sets": 3,
-              "reps": "15-20",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3B · 18.5 kg per hand · rest 60s after both",
+              "notes": "Superset 3B · 18.5 kg per hand · 2-second pause at the top · rest 60s after both",
               "group": "Superset 3"
             }
           ]
@@ -929,24 +913,16 @@
           "exercises": [
             {
               "name": "Bent-Over Barbell Row",
-              "sets": 4,
-              "reps": "8-10",
+              "sets": 3,
+              "reps": "10",
               "rest": 90,
-              "notes": "Superset 1A · 45-50 kg BB · pair with the superman hold",
-              "group": "Superset 1"
-            },
-            {
-              "name": "Superman Hold",
-              "sets": 4,
-              "reps": "12",
-              "rest": 90,
-              "notes": "Superset 1B · arms out wide, 2-second squeeze · rest 90s after both",
-              "group": "Superset 1"
+              "notes": "45-50 kg BB · 1-second pause at the chest",
+              "group": ""
             },
             {
               "name": "Overhead Press",
               "sets": 3,
-              "reps": "8-10",
+              "reps": "10",
               "rest": 90,
               "notes": "Superset 2A · 25-30 kg BB",
               "group": "Superset 2"
@@ -956,23 +932,23 @@
               "sets": 3,
               "reps": "10",
               "rest": 90,
-              "notes": "Superset 2B · 20-30 kg BB · rest 60-90s after both",
+              "notes": "Superset 2B · 20-30 kg BB · 3-second lowering · rest 60-90s after both",
               "group": "Superset 2"
             },
             {
               "name": "Single-Arm Dumbbell Row",
               "sets": 3,
-              "reps": "10-12 / arm",
+              "reps": "10 / arm",
               "rest": 60,
-              "notes": "Superset 3A · 18.5 kg DB",
+              "notes": "Superset 3A · 18.5 kg DB · 1-second pause at the top",
               "group": "Superset 3"
             },
             {
               "name": "Lateral Raise",
               "sets": 3,
-              "reps": "12-15",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3B · 7.5 kg per hand · rest 60s after both",
+              "notes": "Superset 3B · 7.5 kg per hand · 3-second lowering · rest 60s after both",
               "group": "Superset 3"
             }
           ]
@@ -984,50 +960,42 @@
             {
               "name": "Dumbbell Floor Press",
               "sets": 3,
-              "reps": "10-15",
-              "rest": 90,
-              "notes": "Superset 1A · 18.5 kg per hand, 3-second lowering",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 1A · 18.5 kg per hand · 3-second lowering",
               "group": "Superset 1"
             },
             {
               "name": "Dumbbell Floor Fly",
               "sets": 3,
-              "reps": "12-15",
-              "rest": 90,
-              "notes": "Superset 1B · 12-18.5 kg DB · rest 90s after both",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 1B · 12-18.5 kg DB · 2-second pause at the stretch · rest 60s after both",
               "group": "Superset 1"
             },
             {
               "name": "Push-Up",
               "sets": 3,
-              "reps": "max",
-              "rest": 90,
-              "notes": "Superset 2A · hands on books or plates for a deeper stretch",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 2A · hands on two books or plates for a deeper stretch",
               "group": "Superset 2"
             },
             {
               "name": "Overhead Tricep Extension",
               "sets": 3,
-              "reps": "10-12",
-              "rest": 90,
-              "notes": "Superset 2B · 12-15 kg DB · rest 60-90s after both",
-              "group": "Superset 2"
-            },
-            {
-              "name": "Pike Push-Up",
-              "sets": 3,
-              "reps": "8-12",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3A · bodyweight, feet on a chair",
-              "group": "Superset 3"
+              "notes": "Superset 2B · 12-15 kg DB · rest 60s after both",
+              "group": "Superset 2"
             },
             {
               "name": "Hand Grip Strengthener",
               "sets": 3,
-              "reps": "8-12",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3B · max grip · rest 60s after both",
-              "group": "Superset 3"
+              "notes": "Max grip",
+              "group": ""
             }
           ]
         },
@@ -1038,34 +1006,26 @@
             {
               "name": "Barbell Squat",
               "sets": 3,
-              "reps": "12",
+              "reps": "10",
               "rest": 90,
-              "notes": "Superset 1A · start 30 kg, add load as reps allow",
+              "notes": "Superset 1A · start 30 kg, add as reps allow · 3-second lowering, 1-second pause at the bottom",
               "group": "Superset 1"
             },
             {
               "name": "In and Outs",
               "sets": 3,
-              "reps": "12",
+              "reps": "10",
               "rest": 90,
               "notes": "Superset 1B · bodyweight · rest 90s after both",
               "group": "Superset 1"
             },
             {
-              "name": "Walking Dumbbell Lunge",
-              "sets": 3,
-              "reps": "10 / leg",
-              "rest": 90,
-              "notes": "Superset 2A · 10-18.5 kg per hand",
-              "group": "Superset 2"
-            },
-            {
               "name": "Lying Leg Raise",
               "sets": 3,
-              "reps": "12",
-              "rest": 90,
-              "notes": "Superset 2B · bodyweight · rest 60-90s after both",
-              "group": "Superset 2"
+              "reps": "10",
+              "rest": 60,
+              "notes": "Bodyweight · 3-second lowering",
+              "group": ""
             },
             {
               "name": "Single-Leg Dumbbell Romanian Deadlift",
@@ -1090,41 +1050,33 @@
           "isRestDay": false,
           "exercises": [
             {
-              "name": "Underhand Barbell Row",
-              "sets": 3,
-              "reps": "10-12",
-              "rest": 90,
-              "notes": "Superset 1A · 40-45 kg BB · pair with the floor pullover",
-              "group": "Superset 1"
-            },
-            {
               "name": "Barbell Floor Pullover",
               "sets": 3,
-              "reps": "12",
+              "reps": "10",
               "rest": 90,
-              "notes": "Superset 1B · 15-25 kg BB · rest 90s after both",
-              "group": "Superset 1"
+              "notes": "15-25 kg BB",
+              "group": ""
             },
             {
               "name": "Seated Dumbbell Press",
               "sets": 3,
-              "reps": "10-12",
-              "rest": 90,
-              "notes": "Superset 2A · 12-18.5 kg per hand, on a chair",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 2A · 12-18.5 kg per hand · on a chair",
               "group": "Superset 2"
             },
             {
               "name": "Hammer Curl",
               "sets": 3,
-              "reps": "12",
-              "rest": 90,
-              "notes": "Superset 2B · 12 kg per hand · rest 60-90s after both",
+              "reps": "10",
+              "rest": 60,
+              "notes": "Superset 2B · 12 kg per hand · 3-second lowering · rest 60s after both",
               "group": "Superset 2"
             },
             {
               "name": "Rear Delt Fly",
               "sets": 3,
-              "reps": "15",
+              "reps": "10",
               "rest": 60,
               "notes": "Superset 3A · 7.5 kg per hand, bent over",
               "group": "Superset 3"
@@ -1132,9 +1084,9 @@
             {
               "name": "Lateral Raise",
               "sets": 3,
-              "reps": "15-20",
+              "reps": "10",
               "rest": 60,
-              "notes": "Superset 3B · 5-7.5 kg per hand, slow lowering · rest 60s after both",
+              "notes": "Superset 3B · 5-7.5 kg per hand · 3-second lowering · rest 60s after both",
               "group": "Superset 3"
             }
           ]

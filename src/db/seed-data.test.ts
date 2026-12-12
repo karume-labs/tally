@@ -21,6 +21,27 @@ describe("seed data", () => {
     expect(missing.join("; ")).toBe("");
   });
 
+  test("six-day home sessions are five exercises at 3 × 10", () => {
+    const preset = SEED.splits.find(
+      (split) => split.name === "6-Day Home Barbell & Dumbbell",
+    );
+    if (preset == null) {
+      throw new Error("6-day home preset is missing");
+    }
+    for (const day of preset.days) {
+      if (day.isRestDay) {
+        expect(day.exercises).toHaveLength(0);
+        continue;
+      }
+      expect(day.exercises).toHaveLength(5);
+      for (const entry of day.exercises) {
+        expect(typeof entry).not.toBe("string");
+        if (typeof entry === "string") continue;
+        expect(entry.sets).toBe(3);
+      }
+    }
+  });
+
   test("schedules only days the six-day home preset defines", () => {
     const preset = SEED.splits.find(
       (split) => split.name === "6-Day Home Barbell & Dumbbell",

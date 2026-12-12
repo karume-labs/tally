@@ -5,42 +5,12 @@ import type SEED from "./data.json";
 import * as schema from "./schema";
 import { scheduleFor } from "./seed-plan";
 import { replacePresetDayExercises } from "./seed-preset-days";
+import { PREVIOUS_SIX_DAY_PLANS } from "./seed-six-day-legacy";
 
 type SeedDb = ReturnType<typeof getDb>;
 type SeedPreset = (typeof SEED.splits)[number];
 
 export const SIX_DAY_HOME_PRESET = "6-Day Home Barbell & Dumbbell";
-
-// What the preset shipped with before the v2 plan. The seed only replaces an
-// installed copy while its days and exercises still match this, so a plan the
-// user edited is left alone.
-const PREVIOUS_PLAN: string[][] = [
-  [
-    "Dumbbell Floor Fly",
-    "Seated Dumbbell African Curl",
-    "African Curl",
-    "Standard Push-Up",
-    "Close-Grip Push-Up",
-    "Hand Grip Strengthener",
-  ],
-  [
-    "Barbell Squat",
-    "In and Outs",
-    "Barbell Romanian Deadlift",
-    "Lying Leg Raise",
-    "Goblet Squat",
-    "Crunch",
-  ],
-  [],
-  [
-    "Bent-Over Barbell Row",
-    "Barbell Shrug",
-    "Barbell Shoulder Press",
-    "Barbell Upright Row",
-    "Single-Arm Dumbbell Row",
-    "Leaned Lateral Raise",
-  ],
-];
 
 const matchesPreviousPlan = async (
   db: SeedDb,
@@ -51,7 +21,6 @@ const matchesPreviousPlan = async (
     .from(schema.splitDays)
     .where(eq(schema.splitDays.splitId, splitId))
     .orderBy(schema.splitDays.dayOrder);
-  if (days.length !== PREVIOUS_PLAN.length) return false;
 
   const links =
     days.length === 0
@@ -70,16 +39,19 @@ const matchesPreviousPlan = async (
     .from(schema.exercises);
   const nameById = new Map(exercises.map((row) => [row.id, row.name]));
 
-  return days.every((day, index) => {
-    const names = links
-      .filter((link) => link.splitDayId === day.id)
-      .sort((a, b) => a.order - b.order)
-      .map((link) => nameById.get(link.exerciseId));
-    const expected = PREVIOUS_PLAN[index];
-    return (
-      names.length === expected.length &&
-      names.every((name, position) => name === expected[position])
-    );
+  return PREVIOUS_SIX_DAY_PLANS.some((previous) => {
+    if (days.length !== previous.length) return false;
+    return days.every((day, index) => {
+      const names = links
+        .filter((link) => link.splitDayId === day.id)
+        .sort((a, b) => a.order - b.order)
+        .map((link) => nameById.get(link.exerciseId));
+      const expected = previous[index];
+      return (
+        names.length === expected.length &&
+        names.every((name, position) => name === expected[position])
+      );
+    });
   });
 };
 
@@ -92,9 +64,10 @@ interface MigrateSixDayHomeArgs {
 }
 
 /**
- * Upgrades the 6-day home preset to the v2 plan from the PDF. Existing day rows
- * are reused by index instead of recreated: sessions point at split_days, and a
- * delete would either violate that FK or orphan the history.
+ * Upgrades the 6-day home preset to the current PDF plan (five exercises a
+ * session, 3 × 10). Existing day rows are reused by index instead of recreated:
+ * sessions point at split_days, and a delete would either violate that FK or
+ * orphan the history.
  */
 export const migrateSixDayHomePlan = async ({
   db,
