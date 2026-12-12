@@ -6,7 +6,7 @@ import { Icon } from "@/components/ui/icon";
 import { Text } from "@/components/ui/text";
 import { formatRestRemaining } from "@/lib/utils";
 
-interface RestTimerBarProps {
+export interface RestTimerBarProps {
   endsAt: number | null;
   /** The full rest length, for the progress bar. */
   totalSeconds?: number;

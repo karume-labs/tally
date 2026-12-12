@@ -1,10 +1,10 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
 import { ScrollView, View } from "react-native";
-import { RestTimerBar } from "@/components/shared/RestTimerBar";
 import { CancelSessionSheet } from "@/features/workout/components/CancelSessionSheet";
 import { EmptyStateCard } from "@/features/workout/components/EmptyStateCard";
 import { NoActiveSplitCard } from "@/features/workout/components/NoActiveSplitCard";
+import { PinnedRestTimer } from "@/features/workout/components/PinnedRestTimer";
 import { RestDayCard } from "@/features/workout/components/RestDayCard";
 import { SessionCompleteBanner } from "@/features/workout/components/SessionCompleteBanner";
 import { SessionStatsCard } from "@/features/workout/components/SessionStatsCard";
@@ -82,6 +82,15 @@ export default function WorkoutScreen() {
 
   return (
     <View className="flex-1 bg-background">
+      {store.restTimerEndsAt != null && (
+        <PinnedRestTimer
+          endsAt={store.restTimerEndsAt}
+          totalSeconds={activeRestSeconds}
+          nextName={nextName}
+          onSkip={skipRest}
+        />
+      )}
+
       <ScrollView className="flex-1" contentContainerClassName="gap-4 p-5 pb-8">
         <WorkoutNavHeader
           elapsed={elapsed}
@@ -100,15 +109,6 @@ export default function WorkoutScreen() {
               totalVolume={store.totalVolume}
               completedSets={store.completedSets}
             />
-
-            {store.restTimerEndsAt != null && (
-              <RestTimerBar
-                endsAt={store.restTimerEndsAt}
-                totalSeconds={activeRestSeconds}
-                nextName={nextName}
-                onSkip={skipRest}
-              />
-            )}
 
             <WorkoutExerciseList
               exercises={store.exercises}

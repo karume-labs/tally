@@ -85,7 +85,9 @@ export default function HomeScreen() {
         <Text className="text-[11px] font-bold uppercase tracking-[0.2em] text-primary">
           {today}
         </Text>
-        <Text className="text-4xl font-black tracking-tight">Let's go.</Text>
+        <Text className="text-4xl font-black leading-tight tracking-tight">
+          Let's go.
+        </Text>
         <Text className="text-base text-muted-foreground">
           Show up today. The streak takes care of itself.
         </Text>
